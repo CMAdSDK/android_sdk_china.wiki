@@ -1,29 +1,29 @@
-# The main APIs for the Banner Ad
-The SDK Base Version APIs of the Banner Ad are the same as the SDK Ext Version.
+# Banner Ad API
+对于base包sdk以及ext包sdk banner 样式广告的api是一致的
 
 * **com.cmcm.adsdk.banner.CMNativeBannerView**
 
-	Methodology | Method Introduction
+	方法名 | 方法解释
 	------- | -------
-	setPosid(String posid) | Set ad position id
-	setAdSize(CMBannerSize size) |Set banner size
-	setAdListener(CMBannerAdListener listener) | Set banner callback interface
-	loadAd() | downloading ad
-	prepare() | after the success of the load needs to display ads invoke this method
+	setPosid(String posid) | 设置posId
+	setAdSize(CMBannerSize size) |设置banner广告样式
+	setAdListener(CMBannerAdListener listener) | 设置banner广告请求回调接口
+	loadAd() | 加载banner广告
+	prepare() | 加载成功之后调用该方法展示banner样式广告
 
 	
 	
 * 	**com.cmcm.adsdk.banner.CMBannerAdListener**
 
-	Methodology | Method Introduction
+	方法名 | 方法解释
 	------- | -------
-	onAdLoaded(CMAdView view) | ad request success
-	adFailedToLoad(CMAdView view, int error) | ad request failure
-	onAdClicked(CMAdView view) | ad click
+	onAdLoaded(CMAdView view) | banner广告请求成功
+	adFailedToLoad(CMAdView view, int error) | banner广告请求失败
+	onAdClicked(CMAdView view) | 点击banner广告
 
 * **com.cmcm.adsdk.banner.CMBannerAdSize**
 
-	Parameter Name | Parameters description
+	参数 | 参数描述
 	------- | -------
-	CMBannerAdSize.BANNER_320_50 | 320 * 50 size         
-	CMBannerAdSize.BANNER_300_250 | 320 * 250 size
+	CMBannerAdSize.BANNER_320_50 | banner 320 * 50 样式         
+	CMBannerAdSize.BANNER_300_250 | banner 320 * 250 样式
