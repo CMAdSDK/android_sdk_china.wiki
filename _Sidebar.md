@@ -1,4 +1,4 @@
-### [[Home]]
+### [[首页]]
 ### [[Getting Started]]
 ### Integrating the PEGASI SDK
 
