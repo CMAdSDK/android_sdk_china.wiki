@@ -1,76 +1,76 @@
-# The main APIs for the Native Ad
-The SDK Base Version APIs of the Native Ad are a little different from the SDK Ext Version.
+# Native Ad api
+基础包sdk中Native Ad的api与扩展包中的有少许的不同
 
-####SDK Base Version APIs
+####基础包sdk api
 The APIs for SDK Base Version :
 * **com.cmcm.adsdk.nativead.NativeAdManagerMini** 
 
-	Methodology | Method Introduction
+	方法名 | 方法解释
 	------- | -------
-	NativeAdManagerMini(Context context, String posid) | NativaAdManagerMini construct function
-	setNativeAdListener(INativeAdLoaderListener listener)| set callback interface
-	loadAd( )| concurrent load ads
-	preloadAd( )| sequence load ads
-	getAd( )| get ads
+	NativeAdManagerMini(Context context, String posid) | NativeAdManagerMini 构造函数
+	setNativeAdListener(INativeAdLoaderListener listener)| native广告请求的回调接口
+	loadAd( )| 并发请求
+	preloadAd( )| 顺序请求
+	getAd( )| 获取广告对象
 	
 * **com.cmcm.baseapi.ads.INativeAd**
 
-	Methodology | Method Introduction
+	方法名 | 方法解释
 	------- | -------
-	getAdtitle() | ad title
-	getAdBody() | ad description
-	getAdIconUrl() | ad icon url
-	getAdCoverImageUrl() | ad background picture Url
-	getAdCallToAction() | ad button text
-	getAdStarRating() | ad star score（can be null）
-	getAdSocialContext() | ad download amount or website（can be null）
-	hasExpired() | check ad expired（true mean expired）
-	isDownLoadApp() | check download type app (true: yes false: no null: no information
-	setImpressionListener(ImpressionListener listener) | set callback after SDK ad impression report
-	registerViewForInteraction(View view) | bundle ad view with ad itself(requested)
-	unregisterView() | unbundling ad view with ad itself(requested)
+	getAdtitle() | 标题
+	getAdBody() | 描述
+	getAdIconUrl() | 图标链接
+	getAdCoverImageUrl() | 背景图片链接
+	getAdCallToAction() | 按钮文字
+	getAdStarRating() | 返回评分条的值
+	getAdSocialContext() | 广告的下载量或网址等小标题信息
+	hasExpired() | 检测广告是否过去
+	isDownLoadApp() | 该app是否是下载类型 (true: 是 false: 否 null: 无app信息
+	setImpressionListener(ImpressionListener listener) | 设置广告展示上报
+	registerViewForInteraction(View view) | 注册广告view
+	unregisterView() | 取消注册
 
 * **com.cmcm.baseapi.ads.INativeAdLoaderListener**
 
-	Methodology | Method Introduction
+	方法名 | 方法解释
 	------- | -------
-	onAdLoaded() | ad request success
-	adFailedToLoad(int error) | ad request failure
-	adClicked(INativeAd ad) | ad click
+	onAdLoaded() | 广告加载成功回调
+	adFailedToLoad(int error) | 广告加载失败回调
+	adClicked(INativeAd ad) | 广告被点击的回调
 
 ####SDK Ext Version APIs
 The APIs for SDK Ext Version :
 * **com.cmcm.adsdk.nativead.NativeAdManagerEx** 
 
-	Methodology | Method Introduction
+	方法名 | 方法解释
 	------- | -------
-	NativeAdManagerEx(Context context, String posid) | NativaAdManagerEx construct function
-	setNativeAdListener(INativeAdLoaderListener listener)| set callback interface
-	loadAd( )| concurrent load ads
-	preloadAd( )| sequence load ads
-	getAd( )| get ads
+	NativeAdManagerEx(Context context, String posid) | NativaAdManagerEx 构造函数
+	setNativeAdListener(INativeAdLoaderListener listener)| native广告请求的回调接口
+	loadAd( )| 并发请求
+	preloadAd( )| 顺序请求
+	getAd( )| 获取广告对象
 	
 * **com.cmcm.baseapi.ads.INativeAd**
 
-	Methodology | Method Introduction
+	方法名 | 方法解释
 	------- | -------
-	getAdtitle() | ad title
-	getAdBody() | ad description
-	getAdIconUrl() | ad icon url
-	getAdCoverImageUrl() | ad background picture Url
-	getAdCallToAction() | ad button text
-	getAdStarRating() | ad star score（can be null）
-	getAdSocialContext() | ad download amount or website（can be null）
-	hasExpired() | check ad expired（true mean expired）
-	isDownLoadApp() | check download type app (true: yes false: no null: no information
-	setImpressionListener(ImpressionListener listener) | set callback after SDK ad impression report
-	registerViewForInteraction(View view) | bundle ad view with ad itself(requested)
-	unregisterView() | unbundling ad view with ad itself(requested)
+	getAdtitle() | 标题
+	getAdBody() | 描述
+	getAdIconUrl() | 图标链接
+	getAdCoverImageUrl() | 背景图片链接
+	getAdCallToAction() | 按钮文字
+	getAdStarRating() | 返回评分条的值
+	getAdSocialContext() | 广告的下载量或网址等小标题信息
+	hasExpired() | 检测广告是否过去
+	isDownLoadApp() | 该app是否是下载类型 (true: 是 false: 否 null: 无app信息
+	setImpressionListener(ImpressionListener listener) | 设置广告展示上报
+	registerViewForInteraction(View view) | 注册广告view
+	unregisterView() | 取消注册
 
 * **com.cmcm.baseapi.ads.INativeAdLoaderListener**
 
-	Methodology | Method Introduction
+	方法名 | 方法解释
 	------- | -------
-	onAdLoaded() | ad request success
-	adFailedToLoad(int error) | ad request failure
-	adClicked(INativeAd ad) | ad click
+	onAdLoaded() | 广告加载成功回调
+	adFailedToLoad(int error) | 广告加载失败回调
+	adClicked(INativeAd ad) | 广告被点击的回调
