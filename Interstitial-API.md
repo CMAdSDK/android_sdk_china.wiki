@@ -1,22 +1,22 @@
-# The main APIs for the Interstitail Ad
-The SDK Base Version APIs of the Interstitail Ad are the same as the SDK Ext Version.
+# Interstitial Ad API
+对于base包sdk以及ext包sdk banner 样式广告的api是一致的
 * **com.cmcm.adsdk.interstitial.InterstitialAdManager**
 
-	Methodology | Method Description
+	方法名 | 方法解释
 	------- | -------
-	loadAd() | ad downloading
-	showAd() | ad display
-	setInterstitialCallBack(InterstitialAdCallBack listener) | set callback interface
-	setInterstialOverClickEnable(boolean enable) | set whether the shaded are response or not when cliked (no response in default)
+	loadAd() | 插屏广告加载
+	showAd() | 插屏广告展示
+	setInterstitialCallBack(InterstitialAdCallBack listener) | 设置插屏广告请求回调
+	setInterstialOverClickEnable(boolean enable) | 设置插屏广告阴影部分是否可点击
 	
 * **com.cmcm.adsdk.interstitial.InterstitialAdCallBack**
 
-	Methodology | Method Description
+	方法名 | 方法解释
 	--------------- |   -----------------
-		onAdLoaded( )	 | ad request implement                      
-	onAdLoadFailed( ) | ad request failure
-	onAdClicked( ) | ad click
-	onAdDisplayed( ) | ad display
-	onAdDismissed(int errorcode)	 | click ‘close’ button to close ad unit
+		onAdLoaded( )	 | 插屏广告请求成功                      
+	onAdLoadFailed( ) | 插屏广告请求失败
+	onAdClicked( ) | 点击插屏广告
+	onAdDisplayed( ) | 隐藏插屏广告
+	onAdDismissed(int errorcode)	 | 关闭插屏广告
 
 
