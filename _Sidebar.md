@@ -1,18 +1,17 @@
-### [[首页]]
-### [[Getting Started]]
-### Integrating the PEGASI SDK
+### [[入门]]
+### 天马sdk广告样式整合
 
-  - [[Integrating Native Ads|Native Integration]]
-  - [[Integrating Banner Ads|Banner Integration]]
-  - [[Integrating Interstitial Ads|Interstitial Integration]]
-  - [Unity Integration](https://github.com/CMAdSDK/android_sdk.git)
+  - [Native广告样式]
+  - [Banner广告样式]
+  - [Interstitial广告样式]
+  - [示例连接](https://github.com/CMAdSDK/android_sdk_china.git)
 
-### PEGASI SDK API
+### 天马sdk API文档
 
-  - [[Native Ads API|Native Ads API]]
-  - [[Banner Ads API |Banner Ads API]]
-  - [[Interstitial Ads API|Interstitial Ads API]]
+  - [Native API]
+  - [Banner API]
+  - [Interstitial API]
 
-### PEGASI SDK Error Code
+### 天马sdk错误码
 
-  - [[Error Code|Error Code]]
+  - [错误码]
