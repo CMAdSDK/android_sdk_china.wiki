@@ -2,7 +2,7 @@
 基础包sdk中Native Ad的api与扩展包中的有少许的不同
 
 ####基础包sdk api
-The APIs for SDK Base Version :
+对于sdk基础包对外暴露的API :
 * **com.cmcm.adsdk.nativead.NativeAdManagerMini** 
 
 	方法名 | 方法解释
@@ -38,8 +38,8 @@ The APIs for SDK Base Version :
 	adFailedToLoad(int error) | 广告加载失败回调
 	adClicked(INativeAd ad) | 广告被点击的回调
 
-####SDK Ext Version APIs
-The APIs for SDK Ext Version :
+####扩展包sdk api
+对于sdk扩展包对外暴露的API :
 * **com.cmcm.adsdk.nativead.NativeAdManagerEx** 
 
 	方法名 | 方法解释
