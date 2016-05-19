@@ -1,14 +1,14 @@
-# Banner Integration for Android
-Banner ads usually appear at the top or bottom of your app’s screen. Adding one to your app takes just a few lines of code.
-# Prerequisites
-Before integrating banner ads in your app, you’ll need to go through the steps in our [Getting Started Guide](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started) to integrate the SDK into your project.
-#Sample code And obtain Banner Ads Steps
+# Banner Ad 广告样式
+Banner广告通常展示在应用程序的顶部或者底部，通过天马sdk将banner广告添加到你的应用程序中只需要仅仅的几行代码。
+# 准备工作
+在接入Banner广告之前，你需要通过 [Getting Started Guide](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started) 去接入天马sdk到你的项目中去。
+#Demo以及获取Banner广告步骤
 
-**obtain sample code:**
+**Demo:**
 
-For a complete example, check out [the CMAdSDK-sample](https://github.com/CMAdSDK/android_sdk).
+简单Demo示例, 点击 [the CMAdSDK-sample](https://github.com/CMAdSDK/android_sdk_china.git).
 
-**obtain Banner Ads Steps:**
+**获取Banner广告步骤:**
 
 1.Define a Layout XML for your banner ad.
 
@@ -20,9 +20,9 @@ For a complete example, check out [the CMAdSDK-sample](https://github.com/CMAdSD
 
 5.if the acitivity destory , suggest destory the banner view
 
-#Load banner ads in your app
-###1. Check your AndroidManifest.xml file
-Be sure you have the following permissions:
+#app中加载Banner广告
+###检查 AndroidManifest.xml file
+确定AndroidManifest.xml文件中是否有该权限
 
 ```xml
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
@@ -31,32 +31,9 @@ Be sure you have the following permissions:
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 ```
-**Note:**The INTERNET permission is required which is used to access the internet to get ad. The ACCESS_NETWORK_STATE or ACCESS_WIFI_STATE permission are optional which used for checking whether there is avaible Internet connection(suggest configure them).
-
- _**if you integrated PEGASI SDK Ext Version , Please declare the following activities:**_ 
-
-```xml
-<!--for Mopub -->
- <activity android:name="com.mopub.mobileads.MoPubActivity"
-        android:configChanges="keyboardHidden|orientation|screenSize"/>
- <activity android:name="com.mopub.mobileads.MraidActivity"
-        android:configChanges="keyboardHidden|orientation|screenSize"/>
- <activity android:name="com.mopub.common.MoPubBrowser"
-        android:configChanges="keyboardHidden|orientation|screenSize"/>
- <activity android:name="com.mopub.mobileads.MraidVideoPlayerActivity"
-        android:configChanges="keyboardHidden|orientation|screenSize"/>
-<!--for Mopub-->
-```
- _**if you integrated PEGASI SDK Ext Version ,add this tag to your to use Google Play Services:**_ 
-
-```xml
-<meta-data android:name="com.google.android.gms.version"
-        android:value="@integer/google_play_services_version" />
-```
-**Important Note:** If compiling against API Level below 13, exclude screenSize from the manifest entries.
-
-###1.Define a Layout XML for your banner ad.
-**note:** Start by including this XML block to your Activity’s or Fragment’s layout,The layout can be FrameLayout , LinearLayout etc.
+###代码示例
+###1.定义 Layout XML for your banner ad.
+**note:** Activity布局文件中定义一个布局容器,该容器可以是 FrameLayout , LinearLayout etc.
 res/layout/native_ad_layout.xml
 
 ```xml
@@ -65,15 +42,15 @@ res/layout/native_ad_layout.xml
      ...
         />
 ```
-###2.Create CMNativeBannerView and set the size of banner or posId of banner
+###2.创建 CMNativeBannerView and 设置 the size of banner or posId of banner
 ```java
 CMNativeBannerView bannerView = new CMNativeBannerView(Context);
 bannerView.setAdSize(CMBannerAdSize);
 bannerView.setPosid(mAdPosid);
 ```
-**Note:** bannerSize,only support *CMBannerAdSize.BANNER_300_250* or *CMBannerAdSize.BANNER_320_50*
+**Note:** 当前banner样式广告size只支持两种分别是 *CMBannerAdSize.BANNER_300_250* or *CMBannerAdSize.BANNER_320_50*
 
-###3.set callback interface which is CMBannerAdListener
+###3.设置banner广告请求的回调
 
 ```java
 bannerView.setAdListener(new CMBannerAdListener() {
@@ -93,13 +70,13 @@ bannerView.setAdListener(new CMBannerAdListener() {
     }
 });
 ```
-###4.load banner ad and display banner ad
-start load banner ad: 
+###4.加载并展示banner
+加载: 
 
 ```java
 bannerView.loadAd();
 ```
-display banner ad:
+展示：
 
 ```java
 public void onAdLoaded(CMAdView ad) {
@@ -107,7 +84,7 @@ public void onAdLoaded(CMAdView ad) {
      mLayoutContainer.addView(ad);
  }
 ```
-### 5.destory banner view 
+### 5.销毁bannerVeiw
 
 ```java
 @Override
