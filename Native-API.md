@@ -47,7 +47,6 @@
 	NativeAdManagerEx(Context context, String posid) | NativaAdManagerEx 构造函数
 	setNativeAdListener(INativeAdLoaderListener listener)| native广告请求的回调接口
 	loadAd( )| 并发请求
-	preloadAd( )| 顺序请求
 	getAd( )| 获取广告对象
 	
 * **com.cmcm.baseapi.ads.INativeAd**

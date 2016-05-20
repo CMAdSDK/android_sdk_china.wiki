@@ -1,12 +1,12 @@
-# Native Ads Integration for Android
+# 原生广告样式
 原生广告不仅可以让你的应用程序轻松变现而且很容易与你的app相融合。
-# Prerequisites
-在接入Native广告之前，你需要通过 [Getting Started Guide](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started) 去接入天马sdk到你的项目中去。
+# 准备工作
+在接入Native广告之前，你需要通过 [新手入门](https://github.com/CMAdSDK/android_sdk_china/wiki/%E5%85%A5%E9%97%A8) 去接入天马sdk到你的项目中去。
 #Demo以及获取Native广告步骤
 
 **Demo:**
 
-简单Demo示例, 点击 [the CMAdSDK-sample](https://github.com/CMAdSDK/android_sdk_china.git).
+简单Demo示例, 点击 [示例](https://github.com/CMAdSDK/android_sdk_china.git).
 
 **获取Native广告步骤:**
 
@@ -218,4 +218,4 @@ _**注意:**必须注册view 否则展示以及点击将无法上报
 ```
 
 **注意:**Native广告样式的加载以及展示参考示例：
- [CMAdSDK-sample](https://github.com/CMAdSDK/android_sdk_china.git).
+ [示例](https://github.com/CMAdSDK/android_sdk_china.git).

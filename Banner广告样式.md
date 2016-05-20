@@ -1,12 +1,12 @@
 # Banner Ad 广告样式
 Banner广告通常展示在应用程序的顶部或者底部，通过天马sdk将banner广告添加到你的应用程序中只需要仅仅的几行代码。
 # 准备工作
-在接入Banner广告之前，你需要通过 [Getting Started Guide](https://github.com/CMAdSDK/android_sdk/wiki/Getting-Started) 去接入天马sdk到你的项目中去。
+在接入Banner广告之前，你需要通过 [新手入门](https://github.com/CMAdSDK/android_sdk_china/wiki/%E5%85%A5%E9%97%A8) 去接入天马sdk到你的项目中去。
 #Demo以及获取Banner广告步骤
 
 **Demo:**
 
-简单Demo示例, 点击 [the CMAdSDK-sample](https://github.com/CMAdSDK/android_sdk_china.git).
+简单Demo示例, 点击 [示例](https://github.com/CMAdSDK/android_sdk_china.git).
 
 **获取Banner广告步骤:**
 
