@@ -21,19 +21,3 @@ public class MyApplication extends Application {
     }
 }
 ```
-## Updating your AndroidManifest.xml
-
-更新Application在AndroidManifest.xml中name:
-
-```xml
-  <application
-        android:allowBackup="true"
-        android:name="com.cmcm.ads.MyApplication" //更新 application name
-        android:icon="@drawable/ic_launcher"
-        android:label="@string/app_name"
-        android:theme="@style/AppTheme" >
-        <activity android:name=".MainActivity">
-        ...
-        ...
-   </application>
-```
