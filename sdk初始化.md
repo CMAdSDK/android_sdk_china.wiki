@@ -18,6 +18,14 @@ public class MyApplication extends Application {
 
         //if you want to print debug log ,set it
         //CMAdManager.enableLog();
+		//如果接入插屏以及banner广告样式 你需要设置以下接口：
+ 		 /**
+         * 	参数 MyImageLoadListener 
+         * 	如果你本地有图片加载模块，则该参数为你的图片加载模块；
+         * 	如果你本地没有图片加载模块，则参考CMAdSDKDemo 中MyApplication设置该图片加载模块
+         *  
+         */
+         // CMAdManagerFactory.setImageDownloadListener(new MyImageLoadListener());
     }
 }
 ```
