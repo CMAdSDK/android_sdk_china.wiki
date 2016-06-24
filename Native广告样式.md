@@ -169,17 +169,41 @@
                 />
     </RelativeLayout>
 </LinearLayout>
+
+如果接入了三图广告，则需要添加新建一个三图广告样式布局
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/ad_border"
+    android:layout_height="wrap_content" >
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/iv_pic1"
+           ...
+            />
+
+        <ImageView
+            android:id="@+id/iv_pic2"
+           ...
+            />
+
+        <ImageView
+            android:id="@+id/iv_pic3"
+           ...
+            />
+    </LinearLayout>
+
+</LinearLayout>
 ```
 初始化广告数据并在布局中填充数据,
 ```java
-            //step1: Your Ad layout
+            //step1: Your Ad layout 没有接入三图样式的广告的填充  
             mNativeAdView = View.inflate(mContext, R.layout.native_ad_layout, this);
-            String iconUrl = ad.getAdIconUrl();
-            ImageView iconImageView = (ImageView) mNativeAdView
-                    .findViewById(R.id.big_iv_icon);
-            if (iconUrl != null) {
-                VolleyUtil.loadImage(iconImageView, iconUrl);
-            }
             //get image url
             String mainImageUrl = ad.getAdCoverImageUrl();
             if (!TextUtils.isEmpty(mainImageUrl)) {
@@ -187,6 +211,42 @@
                         .findViewById(R.id.iv_main);
                 imageViewMain.setVisibility(View.VISIBLE);
                 VolleyUtil.loadImage(imageViewMain, mainImageUrl);
+            }
+			//接入三图样式的广告填充
+			if(ad.getAdTypeName().equals(Const.KEY_CM) && ((Ad)ad.getAdObject()).getAppShowType() == Ad.SHOW_TYPE_NEWS_THREE_PIC){
+                mNativeAdView = View.inflate(mContext,R.layout.native_ad_three_pics,this);
+				//获取三图的广告图片uri
+                List<String> pics = ad.getExtPics();
+                ImageView img1 = (ImageView)mNativeAdView.findViewById(R.id.iv_pic1);
+                ImageView img2 =(ImageView)mNativeAdView.findViewById(R.id.iv_pic2);
+                ImageView img3 = (ImageView)mNativeAdView.findViewById(R.id.iv_pic3);
+                List<ImageView> imgList = new ArrayList<ImageView>();
+                imgList.add(img1);
+                imgList.add(img2);
+                imgList.add(img3);
+                if(!pics.isEmpty()) {
+                    for (int i = 0; i < imgList.size(); i++) {
+                        VolleyUtil.loadImage(imgList.get(i), pics.get(i));
+                    }
+                }
+            }else{
+			 mNativeAdView = View.inflate(mContext, R.layout.native_ad_layout, this);
+            //get image url
+            String mainImageUrl = ad.getAdCoverImageUrl();
+            if (!TextUtils.isEmpty(mainImageUrl)) {
+                ImageView imageViewMain = (ImageView) mNativeAdView
+                        .findViewById(R.id.iv_main);
+                imageViewMain.setVisibility(View.VISIBLE);
+                VolleyUtil.loadImage(imageViewMain, mainImageUrl);
+           		 }
+			}
+
+			//get icon imageUri
+ 			String iconUrl = ad.getAdIconUrl();
+            ImageView iconImageView = (ImageView) mNativeAdView
+                    .findViewById(R.id.big_iv_icon);
+            if (iconUrl != null) {
+                VolleyUtil.loadImage(iconImageView, iconUrl);
             }
             //fill ad data
             TextView titleTextView = (TextView) mNativeAdView.findViewById(R.id.big_main_title);
