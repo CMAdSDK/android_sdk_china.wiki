@@ -24,6 +24,7 @@
 	getAdCallToAction() | 按钮文字
 	getAdStarRating() | 返回评分条的值
 	getAdSocialContext() | 广告的下载量或网址等小标题信息
+        getExtPics() | 三图样式中三图的uri
 	hasExpired() | 检测广告是否过去
 	isDownLoadApp() | 该app是否是下载类型 (true: 是 false: 否 null: 无app信息
 	setImpressionListener(ImpressionListener listener) | 设置广告展示上报
@@ -60,6 +61,7 @@
 	getAdCallToAction() | 按钮文字
 	getAdStarRating() | 返回评分条的值
 	getAdSocialContext() | 广告的下载量或网址等小标题信息
+        getExtPics() | 三图样式中三图的uri
 	hasExpired() | 检测广告是否过去
 	isDownLoadApp() | 该app是否是下载类型 (true: 是 false: 否 null: 无app信息
 	setImpressionListener(ImpressionListener listener) | 设置广告展示上报
