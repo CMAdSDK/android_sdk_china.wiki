@@ -7,9 +7,9 @@
 
 #Demo以及获取插屏广告步骤
 
-**Demo:**
+**Simple:**
 
-简单Demo示例, 点击 [示例](https://github.com/CMAdSDK/android_sdk_china.git).
+简单Demo示例, 点击 [示例](https://github.com/CMAdSDK/android_sdk_china/tree/master/pegasi_simple).
 
 **获取插屏广告步骤:**
 
@@ -93,4 +93,4 @@
 		}
 ```
 
-插屏Demo示例 CMAdSdkDemo/src/main/java/com/cmcm/ads/InterstitalAdSampleActivity.java
+插屏Simple示例  [示例](https://github.com/CMAdSDK/android_sdk_china/tree/master/pegasi_simple).

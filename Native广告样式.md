@@ -4,9 +4,9 @@
 在接入Native广告之前，你需要通过 [新手入门](https://github.com/CMAdSDK/android_sdk_china/wiki/%E5%85%A5%E9%97%A8) 去接入天马sdk到你的项目中去。
 #Demo以及获取Native广告步骤
 
-**Demo:**
+**Simpe:**
 
-简单Demo示例, 点击 [示例](https://github.com/CMAdSDK/android_sdk_china.git).
+简单Simple示例, 点击 [示例](https://github.com/CMAdSDK/android_sdk_china/tree/master/pegasi_simple).
 
 **获取Native广告步骤:**
 
@@ -73,16 +73,16 @@
   <activity android:name="com.qq.e.ads.ADActivity" android:theme="@android:style/Theme.Translucent" />
 ```
 ###1.创建 NativeAdManager and set posid or INativeAdLoaderListener
-####1.1  基础包
+
 
 ```java
-		//setp1 : create nativeAdManagerMini
+		//setp1 : create nativeAdManager
         //The first parameter：Context
         //The second parameter: posid
-        nativeAdManagerMini = new NativeAdManagerMini(this, mAdPosid);
+        nativeAdManager = new NativeAdManager(this, mAdPosid);
 
         //setp2 : set callback listener(INativeAdLoaderListener)
-        nativeAdManagerMini.setNativeAdListener(new INativeAdLoaderListener() {
+        nativeAdManager.setNativeAdListener(new INativeAdLoaderListener() {
             @Override
             public void adLoaded() {
               //load success
@@ -99,40 +99,15 @@
             }
         });
 ```
-####1.2  扩展包
 
-```java
-        //setp1 : create nativeAdManagerEx
-        //The first parameter：Context
-        //The second parameter: posid
-        nativeAdManagerEx = new NativeAdManagerEx(this, mAdPosid);
-
-        //setp2 : set callback listener(INativeAdLoaderListener)
-        nativeAdManagerEx.setNativeAdListener(new INativeAdLoaderListener() {
-            @Override
-            public void adLoaded() {
-                //ad load  success ,you can do other something here
-            }
-
-            @Override
-            public void adFailedToLoad(int i) {
-                //load failed
-            }
-
-            @Override
-            public void adClicked(INativeAd iNativeAd) {
-               //ad clicked
-            }
-        });
-```
 ###2.加载 Native Ad
 ####2.1  SDK Base Version
 ```java
-  nativeAdManagerMini.loadAd();
+  nativeAdManager.loadAd();
 ```
 ####2.2  SDK Ext Version
 ```java
-  nativeAdManagerEx.loadAd();
+  nativeAdManager.loadAd();
 ```
 ###3.自定义布局展示Native 样式广告 
 自定义展示native 广告样式布局  
@@ -278,4 +253,4 @@ _**注意:**必须注册view 否则展示以及点击将无法上报
 ```
 
 **注意:**Native广告样式的加载以及展示参考示例：
- [示例](https://github.com/CMAdSDK/android_sdk_china.git).
+ [示例](https://github.com/CMAdSDK/android_sdk_china/tree/master/pegasi_simple).

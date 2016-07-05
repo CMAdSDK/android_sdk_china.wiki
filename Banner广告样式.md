@@ -4,9 +4,9 @@ Banner广告通常展示在应用程序的顶部或者底部，通过天马sdk�
 在接入Banner广告之前，你需要通过 [新手入门](https://github.com/CMAdSDK/android_sdk_china/wiki/%E5%85%A5%E9%97%A8) 去接入天马sdk到你的项目中去。
 #Demo以及获取Banner广告步骤
 
-**Demo:**
+**Simple:**
 
-简单Demo示例, 点击 [示例](https://github.com/CMAdSDK/android_sdk_china.git).
+简单simple示例, 点击 [示例](https://github.com/CMAdSDK/android_sdk_china/tree/master/pegasi_simple).
 
 **获取Banner广告步骤:**
 
