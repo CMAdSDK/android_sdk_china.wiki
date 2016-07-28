@@ -42,11 +42,11 @@ res/layout/native_ad_layout.xml
      ...
         />
 ```
-###2.创建 CMNativeBannerView and 设置 the size of banner or posId of banner
+###2.创建 CMNativeBannerView and 设置 the size of banner or adUnitId of banner
 ```java
 CMNativeBannerView bannerView = new CMNativeBannerView(Context);
 bannerView.setAdSize(CMBannerAdSize);
-bannerView.setPosid(mAdPosid);
+bannerView.setPosid(adUnitId);
 ```
 **Note:** 当前banner样式广告size只支持两种分别是 *CMBannerAdSize.BANNER_300_250* or *CMBannerAdSize.BANNER_320_50*
 

@@ -5,7 +5,7 @@
 
 	方法名 | 方法解释
 	------- | -------
-	setPosid(String posid) | 设置posId
+	setPosid(String adUnitId) | 设置adUnitId
 	setAdSize(CMBannerSize size) |设置banner广告样式
 	setAdListener(CMBannerAdListener listener) | 设置banner广告请求回调接口
 	loadAd() | 加载banner广告

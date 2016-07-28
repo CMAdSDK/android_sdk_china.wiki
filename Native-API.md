@@ -7,7 +7,7 @@
 
 	方法名 | 方法解释
 	------- | -------
-	NativeAdManager(Context context, String posid) | NativeAdManager构造函数
+	NativeAdManager(Context context, String adUnitId) | NativeAdManager构造函数
 	setNativeAdListener(INativeAdLoaderListener listener)| native广告请求的回调接口
 	loadAd( )| 并发请求
 	preloadAd( )| 顺序请求

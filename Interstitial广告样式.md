@@ -43,8 +43,8 @@
      if(interstitialAdManager == null) {
 			//step1 : create interstitialAdManager
 			//The first parameter：Context
-			//The second parameter: posid
-			interstitialAdManager = new InterstitialAdManager(this, posid);
+			//The second parameter: adUnitId
+			interstitialAdManager = new InterstitialAdManager(this, adUnitId);
 		}
 		//step2 : set callBack listener if you need .
 		interstitialAdManager

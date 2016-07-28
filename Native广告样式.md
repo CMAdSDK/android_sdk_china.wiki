@@ -78,8 +78,8 @@
 ```java
 		//setp1 : create nativeAdManager
         //The first parameter：Context
-        //The second parameter: posid
-        nativeAdManager = new NativeAdManager(this, mAdPosid);
+        //The second parameter: adUnitId
+        nativeAdManager = new NativeAdManager(this, adUnitId);
 
         //setp2 : set callback listener(INativeAdLoaderListener)
         nativeAdManager.setNativeAdListener(new INativeAdLoaderListener() {
